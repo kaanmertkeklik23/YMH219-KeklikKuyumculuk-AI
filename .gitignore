@@ -1,0 +1,23 @@
+# .NET / Visual Studio build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Runtime SQLite database & temporary QA artifacts
+Veritabani/
+*.db
+*.db-shm
+*.db-wal
+selftest_sonuc.txt
+clean_invoice_qa.png
+clean_zrapor_qa.png
+capture_qa/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
