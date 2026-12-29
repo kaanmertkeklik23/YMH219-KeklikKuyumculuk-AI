@@ -8,6 +8,15 @@
 
 ---
 
+## Proje Raporu & Belgeler (Hızlı Erişim)
+
+- **Proje Raporu (PDF — 22 Sayfa, Tüm UML/ER Diyagramları & Ekran Görüntüleri):** [YMH219_KeklikKuyumculuk_AI_Proje_Raporu.pdf](./YMH219_KeklikKuyumculuk_AI_Proje_Raporu.pdf)
+- **Proje Raporu (Düzenlenebilir Word `.docx`):** [YMH219_KeklikKuyumculuk_AI_Proje_Raporu.docx](./YMH219_KeklikKuyumculuk_AI_Proje_Raporu.docx)
+- **Örnek Çıktı Belgeleri (PDF):** [Örnek Satış Faturası](./Dokumantasyon/Ornek_Satis_Faturasi.pdf) • [Örnek Gün Sonu Z-Raporu](./Dokumantasyon/Ornek_Gun_Sonu_ZRaporu.pdf)
+- **Tek Tıkla İndirme (GitHub Release v1.0.0):** https://github.com/kaanmertkeklik23/YMH219-KeklikKuyumculuk-AI/releases/tag/v1.0.0
+
+---
+
 ## Proje Hakkında
 
 **Keklik Kuyumculuk AI**, Elazığ'da faaliyet gösteren gerçek bir kuyumculuk işletmesi (**Keklik Kuyumculuk — Zihni Keklik**) iş akışları baz alınarak **C# (.NET 10 WinForms)**, **DevExpress 26.2.3**, **SQLite** ve **Çoklu Yapay Zeka (Multi-AI)** mimarisiyle geliştirilmiş kapsamlı bir masaüstü kuyumculuk otomasyon sistemidir.
